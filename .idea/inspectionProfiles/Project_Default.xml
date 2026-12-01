@@ -1,0 +1,26 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="LanguageDetectionInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <value>
+          <list size="11">
+            <item index="0" class="java.lang.String" itemvalue="rookiepy" />
+            <item index="1" class="java.lang.String" itemvalue="PyExecJS" />
+            <item index="2" class="java.lang.String" itemvalue="loguru" />
+            <item index="3" class="java.lang.String" itemvalue="PyQt5-Qt5" />
+            <item index="4" class="java.lang.String" itemvalue="PyQt5" />
+            <item index="5" class="java.lang.String" itemvalue="wheel" />
+            <item index="6" class="java.lang.String" itemvalue="PyQt5_sip" />
+            <item index="7" class="java.lang.String" itemvalue="pywin32-ctypes" />
+            <item index="8" class="java.lang.String" itemvalue="packaging" />
+            <item index="9" class="java.lang.String" itemvalue="setuptools" />
+            <item index="10" class="java.lang.String" itemvalue="docker" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
